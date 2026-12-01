@@ -1,0 +1,48 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_HOST_AUTH_METHOD: trust }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Generate throwaway keys (fresh per run, never real secrets)
+        run: |
+          {
+            echo "NODE_ENV=development"
+            echo "APP_ORIGIN=http://localhost:3000"
+            echo "DATABASE_URL=postgres://postgres@localhost:5432/slss_dev"
+            echo "DATABASE_MIGRATION_URL=postgres://postgres@localhost:5432/slss_dev"
+            echo "REDIS_URL=redis://localhost:6379"
+            echo "DATA_ENCRYPTION_KEY=$(openssl rand -base64 32)"
+            echo "HASH_PEPPER=$(openssl rand -base64 32)"
+          } > .env.local
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format
+      - run: npm audit --audit-level=moderate
+      - run: npm test
+      - run: npm run build
+      - name: End-to-end tests
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y postgresql-client redis-tools
+          npx playwright install --with-deps chromium
+          set -a; . ./.env.local; set +a
+          npm run test:e2e
