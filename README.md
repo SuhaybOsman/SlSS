@@ -1,4 +1,6 @@
-# SLSS — Somaliland Scam Shield (concept build)
+# SLSS: Somaliland Scam Shield (concept build)
+
+**Live demo:** https://suhaybosman.github.io/SlSS/ (browser-only demo with made-up data; source on the `gh-pages` branch)
 
 A national anti-scam reporting and investigation platform: a public site (Somali first, English second)
 where citizens report scams and check numbers before paying, and a restricted staff zone for CID
