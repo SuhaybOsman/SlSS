@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>SLSS · Gaashaanka Khiyaanada</title>
+<meta name="theme-color" content="#0d1f33">
+<title>SLSS · Gaashaanka Khiyaanada Somaliland</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -115,40 +116,142 @@ dialog::backdrop{background:rgba(13,31,51,.6)}
 dialog .in{padding:24px}
 dialog h2{margin:0 0 8px;font-size:22px}
 dialog p{color:var(--mute);margin:0 0 12px}
+
+/* mobile-first overrides */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.big{font-size:18px}html.big body{font-size:18px}
+body{padding-bottom:72px}
+@media(min-width:900px){body{padding-bottom:0}}
+.util .links{display:none}
+@media(min-width:900px){.util .links{display:flex;gap:18px}}
+.util .tsz{background:none;border:1px solid #4a6178;color:#cfd9e3;border-radius:4px;padding:2px 8px;font:inherit;font-size:13px;cursor:pointer}
+header.main{position:sticky;top:0;z-index:20}
+header.main .w{flex-wrap:nowrap;padding-block:10px}
+.brand svg{width:36px;height:42px}
+.brand b{font-size:19px}
+@media(min-width:900px){.brand svg{width:44px;height:50px}.brand b{font-size:22px}}
+.mtog{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:inherit;font-weight:600;cursor:pointer;color:var(--ink)}
+nav.menu{display:none}
+nav.menu.open{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px 14px;box-shadow:0 12px 24px rgba(0,0,0,.08)}
+nav.menu.open a{padding:12px 8px;border-bottom:1px solid var(--bg)}
+nav.menu.open a.cta{margin-top:8px;text-align:center}
+@media(min-width:900px){.mtog{display:none}nav.menu,nav.menu.open{display:flex;flex-direction:row;position:static;box-shadow:none;border:0;padding:0;background:none}nav.menu.open a{border:0;padding:8px 12px}}
+.ribbon.loc{background:#7a1d1d;color:#fff;font-weight:600}
+/* intro */
+.intro{background:linear-gradient(170deg,#fff 0%,#eef4f1 100%);padding-block:28px 36px;border-bottom:1px solid var(--line)}
+.intro .w{display:grid;gap:26px;align-items:center}
+@media(min-width:960px){.intro .w{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.emblems{display:flex;justify-content:flex-start;gap:clamp(10px,3vw,22px);align-items:center;margin-bottom:16px}
+.emblems img{width:clamp(56px,16vw,88px);height:auto;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.emblems .gen{width:clamp(56px,16vw,80px);height:clamp(56px,16vw,80px)}
+.intro h1{font-size:clamp(30px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+.intro h1 span.k{color:var(--g)}
+.intro p.lead{font-size:clamp(17px,2.2vw,19px);color:#3d4b58;margin:0 0 18px;max-width:58ch}
+.acts{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:560px){.acts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.act{display:flex;align-items:center;gap:10px;padding:14px 16px;border-radius:12px;text-decoration:none;font-weight:700;color:#fff;background:var(--g);min-height:56px}
+.act.r{background:var(--red)}.act.p{background:#5b3591}
+.act small{display:block;font-weight:500;opacity:.85;font-size:13px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;color:var(--mute)}
+.trust span::before{content:"✓ ";color:var(--g);font-weight:800}
+.what{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.what h2{font-size:20px;margin:0 0 10px}
+.what ul{margin:0;padding:0;list-style:none}
+.what li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--bg)}
+.what li:first-child{border-top:0}
+.what li b{display:block}
+.what li span{color:var(--mute);font-size:15px}
+.what .ic{width:38px;height:38px}
+/* check heading inside dark band */
+.hero h2.ch{font-size:clamp(26px,4vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px}
+.hero{padding-block:32px 40px}
+/* quiz */
+.quiz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;max-width:760px}
+.quiz .qq{font-size:clamp(19px,2.6vw,22px);font-weight:700;margin:6px 0 14px}
+.quiz .prog{height:6px;background:var(--bg);border-radius:3px;overflow:hidden}
+.quiz .prog i{display:block;height:100%;background:var(--g);transition:width .3s}
+.quiz .yn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quiz .yn button{padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font:inherit;font-weight:700;cursor:pointer;min-height:52px}
+.quiz .yn button:hover{border-color:var(--g)}
+.quiz .verdict{border-radius:12px;padding:16px;margin-top:6px}
+.quiz .verdict.hi{background:var(--redl)}.quiz .verdict.md{background:var(--ambl)}.quiz .verdict.lo{background:var(--gl)}
+.share{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;text-decoration:none}
+/* mobile action bar + quick exit */
+.abar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));gap:6px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.abar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-size:13px;font-weight:700;color:var(--ink);padding:6px 4px;border-radius:10px;min-height:52px}
+.abar a.call{background:var(--red);color:#fff}
+.abar a.rep{background:var(--g);color:#fff}
+@media(min-width:900px){.abar{display:none}}
+.qexit{position:fixed;right:12px;bottom:84px;z-index:31;background:#3b1f5e;color:#fff;border-radius:999px;padding:10px 14px;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+@media(min-width:900px){.qexit{bottom:20px}}
+.panel li{line-height:1.45}
+table{border-collapse:collapse}
+.brand small{display:block;white-space:nowrap;font-size:12px}
+@media(min-width:900px){.brand small{font-size:13px}}
+nav.menu a{font-size:14.5px;padding:8px 10px;white-space:nowrap}
+.util .hot .x{display:none}
+@media(min-width:600px){.util .hot .x{display:inline}}
+section[id],#check{scroll-margin-top:76px}
+.abar{grid-template-columns:1fr 1fr 1fr .8fr}
+.abar a.ex{background:#3b1f5e;color:#fff}
+.qexit{display:none}
+@media(min-width:900px){.qexit{display:block}}
 </style>
 </head>
 <body>
-
 <div class="util"><div class="w">
-  <span class="hot">☎ <span lang="so">Khadka degdegga: 900 (24/7, tijaabo)</span><span lang="en">Emergency line: 900 (24/7, demo)</span></span>
+  <span class="hot">☎ <span lang="so">Khadka degdegga: 900<span class="x"> (24/7, tijaabo)</span></span><span lang="en">Emergency line: 900<span class="x"> (24/7, demo)</span></span></span>
   <span class="sp"></span>
-  <a href="#faq"><span lang="so">Su'aalaha</span><span lang="en">FAQ</span></a>
-  <a href="#contact"><span lang="so">Nala soo xiriir</span><span lang="en">Contact us</span></a>
-  <a href="portal.html#staff"><span lang="so">Gelitaanka shaqaalaha</span><span lang="en">Staff sign-in</span></a>
-  <span class="lang"><button id="bSo" class="on">Soomaali</button> <button id="bEn">English</button></span>
+  <span class="links"><a href="#faq"><span lang="so">Su'aalaha</span><span lang="en">FAQ</span></a><a href="#contact"><span lang="so">Nala soo xiriir</span><span lang="en">Contact us</span></a><a href="portal.html#staff" class="lk"><span lang="so">Gelitaanka shaqaalaha</span><span lang="en">Staff sign-in</span></a></span>
+  <button class="tsz" id="tsz" aria-label="Text size">A+</button>
+  <span class="lang"><button id="bSo" class="on">SO</button> <button id="bEn">EN</button></span>
 </div></div>
 
 <header class="main"><div class="w">
-  <a class="brand" href="./">
-    <svg width="44" height="50" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28 6v10c0 8.5-5.6 14.3-13 17C7.6 30.3 2 24.5 2 16V6z" fill="#0a6a4c"/><path d="M15 5 24.5 8.6v7.6c0 6.2-4 10.6-9.5 12.8V5z" fill="#2fb380"/><path d="M9.5 16.5l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <a class="brand" href="#about">
+    <svg viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28 6v10c0 8.5-5.6 14.3-13 17C7.6 30.3 2 24.5 2 16V6z" fill="#0a6a4c"/><path d="M15 5 24.5 8.6v7.6c0 6.2-4 10.6-9.5 12.8V5z" fill="#2fb380"/><path d="M9.5 16.5l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <span><b>SLSS</b><small lang="so">Gaashaanka Khiyaanada Somaliland</small><small lang="en">Somaliland Scam Shield</small></span>
   </a>
-  <nav class="menu">
+  <button class="mtog" id="mtog" aria-expanded="false" aria-controls="menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span lang="so">Menu</span><span lang="en">Menu</span></button>
+  <nav class="menu" id="menu">
     <a href="#check"><span lang="so">Hubi</span><span lang="en">Check</span></a>
-    <a href="portal.html#track" class="lk"><span lang="so">La soco</span><span lang="en">Track</span></a>
+    <a href="#quiz"><span lang="so">Ma khiyaano baa?</span><span lang="en">Is it a scam?</span></a>
     <a href="#alerts"><span lang="so">Digniinaha</span><span lang="en">Alerts</span></a>
     <a href="#guides"><span lang="so">Tilmaamaha</span><span lang="en">Guides</span></a>
-    <a href="#how"><span lang="so">Sida ay u shaqeyso</span><span lang="en">How it works</span></a>
+    <a href="portal.html#track" class="lk"><span lang="so">La soco</span><span lang="en">Track</span></a>
     <a href="portal.html#report" class="cta lk"><span lang="so">Soo sheeg khiyaano</span><span lang="en">Report a scam</span></a>
   </nav>
 </div></header>
-<div class="ribbon"><span lang="so">Fikrad tijaabo ah. SLSS weli ma aha adeeg dowladeed oo rasmi ah. Lambarrada iyo tirooyinka halkan ku jira waa tusaale.</span><span lang="en">Concept demo. SLSS is not yet an official government service. Numbers and figures shown here are examples.</span></div>
+<div class="ribbon"><span lang="so">Fikrad tijaabo ah. SLSS weli ma aha adeeg dowladeed oo rasmi ah. Lambarrada iyo tirooyinka waa tusaale.</span><span lang="en">Concept demo. SLSS is not yet an official government service. Numbers and figures are examples.</span></div>
+
+<section class="intro" id="about"><div class="w">
+  <div>
+    <div class="emblems"><svg class="gen" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28 6v10c0 8.5-5.6 14.3-13 17C7.6 30.3 2 24.5 2 16V6z" fill="#0a6a4c"/><path d="M15 5 24.5 8.6v7.6c0 6.2-4 10.6-9.5 12.8V5z" fill="#2fb380"/><path d="M9.5 16.5l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <h1><span lang="so">SLSS: <span class="k">Gaashaanka Khiyaanada</span> Somaliland</span><span lang="en">SLSS: the <span class="k">Somaliland Scam Shield</span></span></h1>
+    <p class="lead"><span lang="so">SLSS waa meel qaran oo muwaadin kasta uu ka hubin karo lambar ama akoon ka hor intaanu lacag dirin, uu ka soo sheegi karo khiyaano ama hanjabaad online ah, uuna kala socon karo kiiskiisa. Warbixinnada waxay si toos ah u gaaraan baarayaasha CID iyo qaybta dembiyada cyber-ka.</span><span lang="en">SLSS is a national service where anyone can check a number or account before sending money, report a scam or online threat, and follow their case. Reports go straight to CID and cybercrime investigators.</span></p>
+    <div class="acts">
+      <a class="act" href="#check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span><span lang="so">Hubi lambar</span><span lang="en">Check a number</span><small lang="so">Ka hor intaadan bixin</small><small lang="en">Before you pay</small></span></a>
+      <a class="act r lk" href="portal.html#report"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><span><span lang="so">Soo sheeg</span><span lang="en">Report</span><small lang="so">Khiyaano ama lacag luntay</small><small lang="en">A scam or lost money</small></span></a>
+      <a class="act p lk" href="portal.html#conf"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span><span lang="so">Caawimo qarsoodi</span><span lang="en">Confidential help</span><small lang="so">Hanjabaad sawir/muuqaal</small><small lang="en">Image or video threats</small></span></a>
+    </div>
+    <div class="trust"><span lang="so">Bilaash</span><span lang="en">Free</span><span lang="so">Magacaaga waa la qariyaa</span><span lang="en">Your name is protected</span><span lang="so">Soomaali iyo English</span><span lang="en">Somali and English</span><span lang="so">Taleefan, SMS iyo USSD</span><span lang="en">Web, SMS and USSD</span></div>
+  </div>
+  <div class="what">
+    <h2><span lang="so">Maxaa SLSS qabtaa?</span><span lang="en">What does SLSS do?</span></h2>
+    <ul>
+      <li><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/></svg></span><span><b lang="so">Ilaalinta muwaadinka</b><b lang="en">Protects citizens</b><span lang="so">Hubin, digniino iyo talooyin degdeg ah marka lacag lagaa qaado.</span><span lang="en">Checks, alerts and urgent steps when money is taken.</span></span></li>
+      <li><span class="ic r"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg></span><span><b lang="so">Hakinta lacagta</b><b lang="en">Holds the money</b><span lang="so">Kiisaska cusub waxaa loo diraa bixiyaha si lacagta loo hakiyo ka hor inta aan la soo saarin.</span><span lang="en">Fresh cases go to the provider so funds can be held before cash-out.</span></span></li>
+      <li><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="8" r="3"/><circle cx="10" cy="18" r="3"/><path d="M8.5 7.5 15.3 8M7.5 8.7 9 15M12.6 16.5 16.4 10.4"/></svg></span><span><b lang="so">Baaritaanka</b><b lang="en">Supports investigations</b><span lang="so">Baarayaashu waxay isku xiraan warbixinnada oo raadiyaan kooxaha iyo akoonnada "mule".</span><span lang="en">Investigators link reports and trace networks and mule accounts.</span></span></li>
+      <li><span class="ic p"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span><b lang="so">Sharci iyo kormeer</b><b lang="en">Lawful and audited</b><span lang="so">Xogta xasaasiga ah waxaa la galaa amar sharci oo keliya, ficil kastana waa la diiwaangeliyaa.</span><span lang="en">Sensitive data needs legal authority, and every action is logged.</span></span></li>
+    </ul>
+  </div>
+</div></section>
 
 <section class="hero" id="check"><div class="w">
   <div>
-    <h1><span lang="so">Hubi ka hor intaadan lacag dirin</span><span lang="en">Check before you pay</span></h1>
+    <h2 class="ch"><span lang="so">Hubi ka hor intaadan lacag dirin</span><span lang="en">Check before you pay</span></h2>
     <p class="sub"><span lang="so">Geli lambar taleefan, akoon lacageed, magac ganacsi ama link. Waxaad arkaysaa inta warbixin ee lagu soo sheegay iyo heerka khatarta.</span><span lang="en">Enter a phone number, money account, business name or link. You will see how many reports name it and the risk level.</span></p>
-    <form class="chk" id="f" novalidate>
+<form class="chk" id="f" novalidate>
       <div class="row">
         <div><label class="l" for="ty"><span lang="so">Nooca</span><span lang="en">Type</span></label>
           <select id="ty">
@@ -184,7 +287,6 @@ dialog p{color:var(--mute);margin:0 0 12px}
     <a class="btn red lk" href="portal.html#report"><span lang="so">Soo sheeg hadda</span><span lang="en">Report now</span></a>
   </aside>
 </div></section>
-
 <div class="stats"><div class="w">
   <div><b id="st1">0</b><span lang="so">Hubin maanta</span><span lang="en">Checks today</span></div>
   <div><b id="st2">0</b><span lang="so">Warbixin bishan</span><span lang="en">Reports this month</span></div>
@@ -206,6 +308,11 @@ dialog p{color:var(--mute);margin:0 0 12px}
   </div>
 </div></section>
 
+<section class="s alt" id="quiz"><div class="w">
+  <h2><span lang="so">Ma khiyaano baa? Hubi 1 daqiiqo gudaheed</span><span lang="en">Is it a scam? Find out in a minute</span></h2>
+  <p class="lead"><span lang="so">Ka jawaab shan su'aalood oo ku saabsan fariinta ama wicitaanka aad heshay.</span><span lang="en">Answer five questions about the message or call you received.</span></p>
+  <div class="quiz" id="qz"></div>
+</div></section>
 <section class="s alt" id="alerts"><div class="w two">
   <div class="panel"><h3><span lang="so">Ogeysiisyo</span><span lang="en">Announcements</span></h3><ul id="ann"></ul></div>
   <div class="panel"><h3><span lang="so">Digniinaha cusub</span><span lang="en">Latest alerts</span></h3><ul id="alr"></ul><a class="more lk" href="portal.html#alerts"><span lang="so">Dhammaan digniinaha →</span><span lang="en">All alerts →</span></a></div>
@@ -222,7 +329,7 @@ dialog p{color:var(--mute);margin:0 0 12px}
   </div>
 </div></section>
 
-<section class="s alt" id="guides"><div class="w">
+<section class="s" id="guides"><div class="w">
   <h2><span lang="so">Afar xeer oo ku badbaadiya</span><span lang="en">Four rules that keep you safe</span></h2>
   <p class="lead"><span lang="so">Inta badan khiyaanooyinku waxay jebiyaan mid ka mid ah xeerarkan.</span><span lang="en">Most scams break one of these rules.</span></p>
   <div class="rules">
@@ -233,7 +340,7 @@ dialog p{color:var(--mute);margin:0 0 12px}
   </div>
 </div></section>
 
-<section class="s" id="faq"><div class="w">
+<section class="s alt" id="faq"><div class="w">
   <h2><span lang="so">Su'aalaha inta badan la is weydiiyo</span><span lang="en">Frequently asked questions</span></h2>
   <p class="lead"></p>
   <details><summary><span lang="so">Haddii hubintu waxba ka helin, lambarku ma nabad baa?</span><span lang="en">If the check finds nothing, is the number safe?</span></summary><p><span lang="so">Maya. Waxay kaliya ka dhigan tahay in aan cidi weli soo sheegin. Khiyaanooyin cusub maalin kasta ayay bilaabmaan.</span><span lang="en">No. It only means nobody has reported it yet. New scams start every day.</span></p></details>
@@ -259,6 +366,8 @@ dialog p{color:var(--mute);margin:0 0 12px}
   <div class="bot"><span><span lang="so">La cusbooneysiiyay</span><span lang="en">Last updated</span>: 2 Dis 2026</span><span><span lang="so">Booqdayaasha</span><span lang="en">Visitors</span>: <span id="vis">12,408</span> (<span lang="so">tusaale</span><span lang="en">sample</span>)</span><span>© 2026 SLSS</span></div>
 </div></footer>
 
+<a class="qexit" href="https://www.google.com/search?q=weather+hargeisa" rel="noreferrer"><span lang="so">✕ Ka bax degdeg</span><span lang="en">✕ Quick exit</span></a>
+<nav class="abar" aria-label="Quick actions"><a class="call" href="tel:900"><span>☎ 900</span><span lang="so">Wac hadda</span><span lang="en">Call now</span></a><a href="#check"><span>🔍</span><span lang="so">Hubi</span><span lang="en">Check</span></a><a class="rep lk" href="portal.html#report"><span>⚠</span><span lang="so">Soo sheeg</span><span lang="en">Report</span></a><a class="ex" href="https://www.google.com/search?q=weather+hargeisa" rel="noreferrer"><span>✕</span><span lang="so">Ka bax</span><span lang="en">Exit</span></a></nav>
 <dialog id="dlg"><div class="in">
   <h2><span lang="so">Ogeysiis</span><span lang="en">Notice</span></h2>
   <p lang="so">Kani waa muuqaal tijaabo ah oo SLSS ah. Ma aha adeeg dowladeed oo rasmi ah. Dadka, lambarrada iyo kiisaska halkan ku jira dhammaan waa been abuur, waxaad qortana meelna uma baxo.</p>
@@ -289,7 +398,7 @@ const L=(so,en)=>lang==="so"?so:en;
 function lists(){
  $("#ann").innerHTML=ANN.map(a=>`<li><time>${fd(a[0])}</time>${esc(L(a[1],a[2]))}</li>`).join("");
  const tg={hi:["Khatar sare","High"],md:["Digniin","Warning"],in:["Ogeysiis","Info"]};
- $("#alr").innerHTML=ALR.map(a=>`<li><time>${fd(a[1])}</time><span class="tag ${a[0]}">${L(...tg[a[0]])}</span>${esc(L(a[2],a[3]))}</li>`).join("");
+ $("#alr").innerHTML=ALR.map(a=>`<li><time>${fd(a[1])}</time><span class="tag ${a[0]}">${L(...tg[a[0]])}</span>${esc(L(a[2],a[3]))}<br><a class="share" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(L("Digniin SLSS: ","SLSS alert: ")+L(a[2],a[3]))}">${L("La wadaag WhatsApp","Share on WhatsApp")}</a></li>`).join("");
 }
 let ans=0;
 function newCap(){const a=2+Math.floor(Math.random()*8),b=1+Math.floor(Math.random()*9);ans=a+b;$("#cq").textContent=`${a} + ${b} =`;$("#ca").value=""}
@@ -331,5 +440,32 @@ const dlg=$("#dlg");let seen=false;try{seen=sessionStorage.getItem("slss-notice"
 if(!seen&&dlg.showModal){dlg.showModal()}
 $("#dok").onclick=()=>{dlg.close();try{sessionStorage.setItem("slss-notice","1")}catch(e){}};
 }</script>
+<script>
+{const $=s=>document.querySelector(s);const lng=()=>document.documentElement.dataset.lang||"so";const L=(a,b)=>lng()==="so"?a:b;
+const mt=$("#mtog"),mn=$("#menu");
+mt.onclick=()=>{const o=mn.classList.toggle("open");mt.setAttribute("aria-expanded",o)};
+mn.addEventListener("click",e=>{if(e.target.closest("a"))mn.classList.remove("open"),mt.setAttribute("aria-expanded","false")});
+let big=false;try{big=localStorage.getItem("slss-big")==="1"}catch(e){}
+const applyBig=()=>document.documentElement.classList.toggle("big",big);applyBig();
+$("#tsz").onclick=()=>{big=!big;applyBig();try{localStorage.setItem("slss-big",big?"1":"0")}catch(e){}};
+const Q=[["Ma lagaa codsaday PIN, OTP ama furaha sirta ah?","Were you asked for a PIN, OTP or password?",3],
+["Ma lagu degdegsiiyay, tusaale \"hadda samee ama waad lumin\"?","Were you rushed, e.g. \"do it now or lose out\"?",2],
+["Ma lagaa dalbaday lacag horudhac ah (fiiso, shaqo, abaalmarin)?","Were you asked to pay upfront (visa, job, prize)?",2],
+["Ma lagu yiri lacag ayaa si khaldan laguugu soo diray, dib u celi?","Were you told money was sent by mistake and to return it?",3],
+["Qofku ma iska dhigay sarkaal, bangi ama qaraabo aadan hubin?","Did they claim to be an officer, bank or relative you could not verify?",2]];
+let qi=0,sc=0;
+function draw(){const z=$("#qz");if(!z)return;
+ if(qi<Q.length){z.innerHTML=`<div class="prog"><i style="width:${qi/Q.length*100}%"></i></div><div style="margin-top:10px;color:var(--mute);font-size:14px">${qi+1} / ${Q.length}</div><div class="qq">${L(Q[qi][0],Q[qi][1])}</div><div class="yn"><button data-a="1">${L("Haa","Yes")}</button><button data-a="0">${L("Maya","No")}</button></div>`;return}
+ const lv=sc>=4?"hi":sc>=2?"md":"lo";
+ const tx={hi:[["Waxay u badan tahay khiyaano.","This is very likely a scam."],["Ha dirin lacag, ha bixin PIN. Haddii aad hore u dirtay, wac 900 hadda kadibna soo sheeg.","Do not send money or share your PIN. If you already paid, call 900 now, then report it."]],
+ md:[["Calaamado khiyaano ayaa jira.","There are warning signs."],["Joogso oo hubi. Dib ugu wac qofka lambarkiisa rasmiga ah, lambarkana kor ka hubi.","Stop and verify. Call them back on an official number and check the number above."]],
+ lo:[["Calaamado badan lama arkin.","Few warning signs."],["Weli taxaddar. Haddii wax kuu muuqdaan khalad, hubi lambarka ama na weydii.","Stay careful. If something feels off, check the number or ask us."]]}[lv];
+ z.innerHTML=`<div class="verdict ${lv}"><div class="qq" style="margin:0 0 6px">${L(...tx[0])}</div><p style="margin:0 0 12px">${L(...tx[1])}</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn red lk" href="portal.html?lang=${lng()}#report">${L("Soo sheeg","Report it")}</a><a class="btn ghost" href="#check">${L("Hubi lambarka","Check the number")}</a><button class="btn ghost" id="qre">${L("Dib u bilow","Start again")}</button></div></div>`;
+ $("#qre").onclick=()=>{qi=0;sc=0;draw()}}
+document.addEventListener("click",e=>{const b=e.target.closest("#qz .yn button");if(!b)return;if(b.dataset.a==="1")sc+=Q[qi][2];qi++;draw()});
+draw();
+new MutationObserver(()=>draw()).observe(document.documentElement,{attributes:true,attributeFilter:["data-lang"]});
+}
+</script>
 </body>
 </html>
